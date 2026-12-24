@@ -1,0 +1,9 @@
+# Fujifilm firmware and third-party inputs are never committed: put them here locally.
+inputs/*
+!inputs/README.md
+
+# Build output (stock unpack + patched images)
+build/
+
+__pycache__/
+*.pyc

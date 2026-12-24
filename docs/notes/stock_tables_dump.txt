@@ -1,0 +1,209 @@
+# X-T2 4.41 film tables (stock)
+
+## Main ConvTable @0x00E8BBB4  (row = UI value; bkup, ptp, mode, dev)
+  row 0:      0      0      0      1   STD
+  row 1:      1      2      1      3   F1b
+  row 2:      2   --        2   --     F1c
+  row 3:      3      1      3      2   F2
+  row 4:      4   --        4   --     B_AND_W
+  row 5:      5      4      5     10   SEPIA
+  row 6:      6   --        6   --     CHROME
+  row 7:   --     --     --     --     
+  row 8:      7      3      7      6   MONO_N
+  row 9:      8      8      8      8   MONO_R
+  row10:      9      7      9      7   MONO_Y
+  row11:     10      9     10      9   MONO_G
+  row12:     11      6     11      5   NEGA_COL_1
+  row13:     12      5     12      4   NEGA_COL_2
+  row14:     13     10     13     11   CLASSIC_CHROME
+  row15:   --     --     --     --     
+  row16:     14     11     14     12   ACROS_N
+  row17:     15     13     15     14   ACROS_R
+  row18:     16     12     16     13   ACROS_Y
+  row19:     17     14     17     15   ACROS_G
+  row20:  65535  65535  65535  65535   
+  row21:      0   --     --        1   
+  row22:      1   --     --        2   
+  row23:  65535  65535  65535  65535   
+  row24:      0   --     --     --     
+  row25:      1   --     --     --     
+  row26:  65535  65535  65535  65535   
+  row27:      0   --        1   --     F1b
+  row28:      1   --        2   --     F1c
+  row29:      2   --        3   --     F2
+  row30:      3   --        4   --     B_AND_W
+  row31:      5   --        5   --     SEPIA
+
+## Bkt ConvTable @0x00E852AC  (row = UI value; bkup, ptp, mode, dev)
+  row 0:      0   --        0      1   STD
+  row 1:      1   --        1      3   F1b
+  row 2:      2   --        2   --     F1c
+  row 3:      3   --        3      2   F2
+  row 4:      4   --        4   --     B_AND_W
+  row 5:      5   --        5     10   SEPIA
+  row 6:      6   --        6   --     CHROME
+  row 7:   --     --     --        6   
+  row 8:      7   --        7      6   MONO_N
+  row 9:      8   --        8      8   MONO_R
+  row10:      9   --        9      7   MONO_Y
+  row11:     10   --       10      9   MONO_G
+  row12:     11   --       11      5   NEGA_COL_1
+  row13:     12   --       12      4   NEGA_COL_2
+  row14:     13   --       13     11   CLASSIC_CHROME
+  row15:   --     --     --     --     
+  row16:     14   --       14   --     ACROS_N
+  row17:     15   --       15   --     ACROS_R
+  row18:     16   --       16   --     ACROS_Y
+  row19:     17   --       17   --     ACROS_G
+  row20:  65535  65535  65535  65535   
+  row21:   --     --        0   --     STD
+  row22:   --     --        1   --     F1b
+  row23:  65535  65535  65535  65535   
+  row24:      0      0 4294967281 4294962296   
+  row25:      1      1 4294967282 4294962629   
+  row26:      2      2 4294967283 4294962963   
+  row27:      3      3 4294967284 4294963296   
+  row28:      4      4 4294967285 4294963629   
+  row29:      5      5 4294967286 4294963963   
+  row30:      6      6 4294967287 4294964296   
+  row31:      7      7 4294967288 4294964629   
+
+## CapMain @0x00E7BCCC  (mode + 8B flags)
+  row 0: mode   0 STD             flags 02 02 02 02 02 02 02 02
+  row 1: mode   3 F2              flags 01 01 00 01 01 01 01 01
+  row 2: mode   1 F1b             flags 01 01 00 01 01 01 01 01
+  row 3: mode  11 NEGA_COL_1      flags 01 01 00 01 01 01 01 01
+  row 4: mode  12 NEGA_COL_2      flags 01 01 00 01 01 01 01 01
+  row 5: mode   4 B_AND_W         flags 00 00 00 00 00 00 00 00
+  row 6: mode   7 MONO_N          flags 01 01 00 01 01 01 01 01
+  row 7: mode   9 MONO_Y          flags 01 01 00 01 01 01 01 01
+  row 8: mode   8 MONO_R          flags 01 01 00 01 01 01 01 01
+  row 9: mode  10 MONO_G          flags 01 01 00 01 01 01 01 01
+  row10: mode  14 ACROS_N         flags 01 01 00 01 01 01 01 01
+  row11: mode  15 ACROS_R         flags 01 01 00 01 01 01 01 01
+  row12: mode  16 ACROS_Y         flags 01 01 00 01 01 01 01 01
+  row13: mode  17 ACROS_G         flags 01 01 00 01 01 01 01 01
+  row14: mode   5 SEPIA           flags 01 01 00 01 01 01 01 01
+  row15: mode  13 CLASSIC_CHROME  flags 01 01 00 01 01 01 01 01
+  row16: <END 0x7FFFFFFE>
+
+## CapBkt1 @0x00E7CBA4  (mode + 8B flags)
+  row 0: mode   0 STD             flags 02 02 02 02 02 02 02 02
+  row 1: mode   3 F2              flags 00 00 00 01 01 01 01 00
+  row 2: mode   1 F1b             flags 00 00 00 01 01 01 01 00
+  row 3: mode  11 NEGA_COL_1      flags 00 00 00 01 01 01 01 00
+  row 4: mode  12 NEGA_COL_2      flags 00 00 00 01 01 01 01 00
+  row 5: mode   4 B_AND_W         flags 00 00 00 00 00 00 00 00
+  row 6: mode   7 MONO_N          flags 00 00 00 01 01 01 01 00
+  row 7: mode   9 MONO_Y          flags 00 00 00 01 01 01 01 00
+  row 8: mode   8 MONO_R          flags 00 00 00 01 01 01 01 00
+  row 9: mode  10 MONO_G          flags 00 00 00 01 01 01 01 00
+  row10: mode  14 ACROS_N         flags 00 00 00 01 01 01 01 00
+  row11: mode  15 ACROS_R         flags 00 00 00 01 01 01 01 00
+  row12: mode  16 ACROS_Y         flags 00 00 00 01 01 01 01 00
+  row13: mode  17 ACROS_G         flags 00 00 00 01 01 01 01 00
+  row14: mode   5 SEPIA           flags 00 00 00 01 01 01 01 00
+  row15: mode  13 CLASSIC_CHROME  flags 00 00 00 01 01 01 01 00
+  row16: <END 0x7FFFFFFE>
+
+## CapBkt2 @0x00E7CC70  (mode + 8B flags)
+  row 0: mode   0 STD             flags 00 00 00 01 01 01 01 00
+  row 1: mode   3 F2              flags 02 02 02 02 02 02 02 02
+  row 2: mode   1 F1b             flags 00 00 00 01 01 01 01 00
+  row 3: mode  11 NEGA_COL_1      flags 00 00 00 01 01 01 01 00
+  row 4: mode  12 NEGA_COL_2      flags 00 00 00 01 01 01 01 00
+  row 5: mode   4 B_AND_W         flags 00 00 00 00 00 00 00 00
+  row 6: mode   7 MONO_N          flags 00 00 00 01 01 01 01 00
+  row 7: mode   9 MONO_Y          flags 00 00 00 01 01 01 01 00
+  row 8: mode   8 MONO_R          flags 00 00 00 01 01 01 01 00
+  row 9: mode  10 MONO_G          flags 00 00 00 01 01 01 01 00
+  row10: mode  14 ACROS_N         flags 00 00 00 01 01 01 01 00
+  row11: mode  15 ACROS_R         flags 00 00 00 01 01 01 01 00
+  row12: mode  16 ACROS_Y         flags 00 00 00 01 01 01 01 00
+  row13: mode  17 ACROS_G         flags 00 00 00 01 01 01 01 00
+  row14: mode   5 SEPIA           flags 00 00 00 01 01 01 01 00
+  row15: mode  13 CLASSIC_CHROME  flags 00 00 00 01 01 01 01 00
+  row16: <END 0x7FFFFFFE>
+
+## CapBkt3 @0x00E7CD3C  (mode + 8B flags)
+  row 0: mode   0 STD             flags 00 00 00 01 01 01 01 00
+  row 1: mode   3 F2              flags 00 00 00 01 01 01 01 00
+  row 2: mode   1 F1b             flags 02 02 02 02 02 02 02 02
+  row 3: mode  11 NEGA_COL_1      flags 00 00 00 01 01 01 01 00
+  row 4: mode  12 NEGA_COL_2      flags 00 00 00 01 01 01 01 00
+  row 5: mode   4 B_AND_W         flags 00 00 00 00 00 00 00 00
+  row 6: mode   7 MONO_N          flags 00 00 00 01 01 01 01 00
+  row 7: mode   9 MONO_Y          flags 00 00 00 01 01 01 01 00
+  row 8: mode   8 MONO_R          flags 00 00 00 01 01 01 01 00
+  row 9: mode  10 MONO_G          flags 00 00 00 01 01 01 01 00
+  row10: mode  14 ACROS_N         flags 00 00 00 01 01 01 01 00
+  row11: mode  15 ACROS_R         flags 00 00 00 01 01 01 01 00
+  row12: mode  16 ACROS_Y         flags 00 00 00 01 01 01 01 00
+  row13: mode  17 ACROS_G         flags 00 00 00 01 01 01 01 00
+  row14: mode   5 SEPIA           flags 00 00 00 01 01 01 01 00
+  row15: mode  13 CLASSIC_CHROME  flags 00 00 00 01 01 01 01 00
+  row16: <END 0x7FFFFFFE>
+
+## descriptor @0x00EE5144 [section-5]
+  000000DD 01FC0252 0000000B 00000000 00ECBDEC 00E8F9F0 00E8E900 000001A0 00000000 00000000 00000001 00000000
+  +0x14 val  -> 0x00E8F9F0 [section-5]   +0x18 disp -> 0x00E8E900 [section-5]
+  val[0..23]: 0/0 3/0 1/0 E/0 D/0 C/0 F/E93790 7/EE1D0C 5/0 7FFFFFFE/0 0/780 782/0 0/0 0/0 0/0 0/0 0/781 783/0 0/0 0/0 0/0 0/0 FFFFFFFF/FFFFFFFF FFFFFFFF/FFFFFFFF
+  disp[0]: 000004C5 FF0006E1 000004EC 000001A1 FF0005B2 00000000 FF000759 00000000 00000000 00000000 00000000 00000000
+  disp[1]: 000004C5 FF0006E2 000004ED 000001A4 FF0005B3 00000000 FF0002C9 00000000 00000000 00000000 00000000 00000000
+  disp[2]: 000004C5 FF0006E3 000004EE 000001A7 FF0005B4 00000000 FF0002CA 00000000 00000000 00000000 00000000 00000000
+  disp[3]: 000004C5 FF0006E4 000004F5 0000058A FF0005B5 00000000 FF0002CB 00000000 00000000 00000000 00000000 00000000
+
+## descriptor @0x00EEA330 [section-5]
+  00000000 01FC0209 0000000B 00000000 00000000 00EACC0C 00EB8B20 00000009 019D037E 00000008 00000000 00EB36C0
+  +0x14 val  -> 0x00EACC0C [section-5]   +0x18 disp -> 0x00EB8B20 [section-5]
+  val[0..23]: 0/0 3/0 1/0 E/0 D/0 C/0 F/EAC54C 7/EA19EC 5/0 7FFFFFFE/0 960/0 0/0 0/0 0/0 0/0 0/0 960/0 0/0 0/0 0/0 0/0 0/0 960/0 0/0
+  disp[0]: 000004C5 00000000 000004EC 000001A1 FF0005B2 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+  disp[1]: 000004C5 00000000 000004ED 000001A4 FF0005B3 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+  disp[2]: 000004C5 00000000 000004EE 000001A7 FF0005B4 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+  disp[3]: 000004C5 00000000 000004F5 0000058A FF0005B5 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+
+## descriptor @0x00EBCDF8 [section-5]
+  00000000 01FC022F 00000008 00000000 00EB53BC 00EB41A0 00EA9DD0 000000BC 006E0341 00000008 00000000 00EAC568
+  +0x14 val  -> 0x00EB41A0 [section-5]   +0x18 disp -> 0x00EA9DD0 [section-5]
+  val[0..23]: 0/0 3/0 1/0 E/0 D/0 C/0 F/EE6E40 7/EAB100 5/0 7FFFFFFE/0 480358/8 0/EA756C EDEACC/E93950 147/2440483 2B/0 EE6D58/EBDEE0 EACC5C/1EE 3C90036/8 0/EC1350 EB06C8/EB4080 119/315 0/0 0/0 0/0
+  disp[0]: 000004C5 FF0006E1 000004EC 000001A1 FF0005B2 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+  disp[1]: 000004C5 FF0006E2 000004ED 000001A4 FF0005B3 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+  disp[2]: 000004C5 FF0006E3 000004EE 000001A7 FF0005B4 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+  disp[3]: 000004C5 FF0006E4 000004F5 0000058A FF0005B5 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+
+## descriptor @0x00EDB9F4 [section-5]
+  00000000 01FC022F 00000008 00000000 00EE9C14 00EB41A0 00EA9DD0 0000006F 00000A0E 00000000 00000000 00000A1C
+  +0x14 val  -> 0x00EB41A0 [section-5]   +0x18 disp -> 0x00EA9DD0 [section-5]
+  val[0..23]: 0/0 3/0 1/0 E/0 D/0 C/0 F/EE6E40 7/EAB100 5/0 7FFFFFFE/0 480358/8 0/EA756C EDEACC/E93950 147/2440483 2B/0 EE6D58/EBDEE0 EACC5C/1EE 3C90036/8 0/EC1350 EB06C8/EB4080 119/315 0/0 0/0 0/0
+  disp[0]: 000004C5 FF0006E1 000004EC 000001A1 FF0005B2 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+  disp[1]: 000004C5 FF0006E2 000004ED 000001A4 FF0005B3 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+  disp[2]: 000004C5 FF0006E3 000004EE 000001A7 FF0005B4 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+  disp[3]: 000004C5 FF0006E4 000004F5 0000058A FF0005B5 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+
+## zero runs >= 1 KiB inside initialized section-5/6 (candidate caves, NOT yet proven unused)
+  section-5: 0x00FA7B80 .. 0x00FADBC0    24640 B   direct-word-refs-to-start=0
+  section-5: 0x00F59B50 .. 0x00F5C62C    10972 B   direct-word-refs-to-start=0
+  section-5: 0x00F622C0 .. 0x00F64D98    10968 B   direct-word-refs-to-start=0
+  section-5: 0x00F5DF10 .. 0x00F609E4    10964 B   direct-word-refs-to-start=0
+  section-5: 0x00F66680 .. 0x00F69150    10960 B   direct-word-refs-to-start=0
+  section-5: 0x00F56D50 .. 0x00F5826C     5404 B   direct-word-refs-to-start=0
+  section-5: 0x00F54950 .. 0x00F55E64     5396 B   direct-word-refs-to-start=0
+  section-5: 0x00EDE1C0 .. 0x00EDE9CC     2060 B   direct-word-refs-to-start=0
+  section-5: 0x00EB6DE0 .. 0x00EB75E8     2056 B   direct-word-refs-to-start=0
+  section-5: 0x00F986B0 .. 0x00F98E34     1924 B   direct-word-refs-to-start=0
+  section-5: 0x00DF78F0 .. 0x00DF8000     1808 B   direct-word-refs-to-start=0
+  section-5: 0x00FADC70 .. 0x00FAE2C8     1624 B   direct-word-refs-to-start=0
+  section-6: 0x019C3D70 .. 0x019C5C2A     7866 B   direct-word-refs-to-start=0
+  section-6: 0x019E0B20 .. 0x019E269E     7038 B   direct-word-refs-to-start=0
+  section-6: 0x019C6960 .. 0x019C84BA     7002 B   direct-word-refs-to-start=0
+  section-6: 0x019C9700 .. 0x019CAD5E     5726 B   direct-word-refs-to-start=0
+  section-6: 0x019C2100 .. 0x019C339A     4762 B   direct-word-refs-to-start=0
+  section-6: 0x019E33B0 .. 0x019E4640     4752 B   direct-word-refs-to-start=0
+  section-6: 0x019CC2D0 .. 0x019CD4BE     4590 B   direct-word-refs-to-start=0
+  section-6: 0x019DE2A0 .. 0x019DF43A     4506 B   direct-word-refs-to-start=0
+  section-6: 0x019CED20 .. 0x019CFD6E     4174 B   direct-word-refs-to-start=0
+  section-6: 0x019DBA00 .. 0x019DCA0E     4110 B   direct-word-refs-to-start=0
+  section-6: 0x013D4030 .. 0x013D5002     4050 B   direct-word-refs-to-start=0
+  section-6: 0x01AA90C0 .. 0x01AAA000     3904 B   direct-word-refs-to-start=0
+
+  section-6 tail 0x1AA9000..0x1AAA000: nonzero bytes = 135, last nonzero @0x01AA90BC
